@@ -10,12 +10,9 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="w-full bg-black pt-[90px] scroll-mt-[90px]"
-    >
+      className="w-full bg-[#0d0d15] pt-[90px] scroll-mt-[90px]">
       <div className="mx-auto w-full max-w-[1440px] px-6 lg:px-20 min-h-[calc(100vh-90px)] flex flex-col justify-center 2xl:w-[80%]">
-
         <div className="flex flex-col items-center text-center lg:flex-row lg:justify-between lg:text-left gap-16">
-
           <div className="flex flex-col items-center lg:items-start max-w-xl text-white">
             <h4 className="text-lg lg:text-xl tracking-[0.3em] text-gray-400 font-semibold mb-4">
               HELLO, MY NAME IS
@@ -43,8 +40,7 @@ export default function Hero() {
 
             <a
               href="https://drive.google.com/uc?export=download&id=14bRWxjwhOEsk3njaYGU_cc2oHHtQ6TwK"
-              rel="noopener noreferrer"
-            >
+              rel="noopener noreferrer">
               <button className="mt-6 rounded-full font-bold border-2 border-red-500 px-8 py-4 hover:bg-red-500 transition">
                 Download Resume
               </button>
@@ -83,8 +79,7 @@ export default function Hero() {
           <span className="rounded-full bg-red-500 p-3 cursor-pointer hover:bg-transparent hover:border-[3px] hover:border-red-500 transition">
             <Link
               href="https://www.linkedin.com/in/emmanuel-ozochi-45b835247/"
-              target="_blank"
-            >
+              target="_blank">
               <Linkedin className="w-5 h-5 lg:w-7 lg:h-7 text-white" />
             </Link>
           </span>

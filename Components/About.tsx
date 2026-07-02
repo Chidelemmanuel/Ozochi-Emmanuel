@@ -9,20 +9,23 @@ import HTML from "@/public/html-1.svg";
 import CSS from "@/public/css.png";
 import Bootstrap from "@/public/bootstrap-5-1.svg";
 import Git from "@/public/git-icon.svg";
+import Expo from "@/public/expo.png";
 
 export default function AboutMe() {
 
     const skills = [
-        { name: "Next.Js", icon: NextJsLogo },
-        { name: "React.Js", icon: ReactJsLogo },
-        { name: "TypeScript", icon: TsLogo },
-        { name: "JavaScript", icon: JsLogo },
-        { name: "RESTful API", icon: API },
-        { name: "Tailwind CSS", icon: TailwindLogo },
-        { name: "HTML", icon: HTML },
-        { name: "CSS", icon: CSS },
-        { name: "Bootstrap", icon: Bootstrap },
-        { name: "Git & GitHub", icon: Git },
+      { name: "React Native", icon: ReactJsLogo },
+      { name: "Expo", icon: Expo },
+      { name: "Next.Js", icon: NextJsLogo },
+      { name: "React.Js", icon: ReactJsLogo },
+      { name: "TypeScript", icon: TsLogo },
+      { name: "JavaScript", icon: JsLogo },
+      { name: "RESTful API", icon: API },
+      { name: "Tailwind CSS", icon: TailwindLogo },
+      { name: "HTML", icon: HTML },
+      { name: "CSS", icon: CSS },
+      { name: "Bootstrap", icon: Bootstrap },
+      { name: "Git & GitHub", icon: Git },
     ];
 
   return (

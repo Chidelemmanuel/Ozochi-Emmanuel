@@ -1,67 +1,80 @@
-import Image from "next/image"
-// import WebDev from "@/public/webdev.png"
-import Mobile from "@/public/Mobile app development company Toronto _ SKYHiDEV.jpeg" 
-// import Desktop from "@/public/Sviluppo di nuove app su desktop _ Vettore Gratis.jpeg" 
+import { Smartphone, AppWindow, Braces } from "lucide-react";
 
-export default function Services () {
-    return (
-        <div id="services" className="w-full flex flex-col items-center bg-[#101010] scroll-mt-20 text-white py-10">
-            <h2 className="text-center text-3xl font-bold my-5 relative">
-                My Services
-                <span className="block w-20 h-1 bg-red-500 mx-auto mt-2 rounded-full"></span>
-            </h2>
+export default function Services() {
+  const servicesList = [
+    {
+      id: "01",
+      icon: Smartphone,
+      title: "Mobile Development",
+      description: "Cross-platform mobile apps with React Native — fast, native-feeling, and built to scale. From real-time chat to secure payments and AI-driven health tracking.",
+      tags: ["React Native", "TypeScript", "Zustand", "Redux"]
+    },
+    {
+      id: "02",
+      icon: AppWindow,
+      title: "Frontend — React, Next.js",
+      description: "Responsive, accessible web interfaces with a sharp eye for UI/UX. Years of building production frontend's in React and the Next.js App Router.",
+      tags: ["React", "Next.js", "Tailwind CSS", "HTML/CSS"]
+    },
+    {
+      id: "03",
+      icon: Braces,
+      title: "Languages & Engineering",
+      description: "Type-safe, maintainable code end to end — clean state management, smooth API integration, and tested, performant components. Some full-stack with InertiaJS & AdonisJS.",
+      tags: ["TypeScript", "JavaScript", "REST APIs", "Jest"]
+    }
+  ];
 
-            <div className="flex flex-col gap-15 mt-10 mx-auto items-center lg:flex-row my-10 2xl:w-[80%] 2xl:px-22 2xl:items-center">
-                <div className="flex flex-col max-w-[350px] bg-[#191919] rounded-md items-center">
-                    <span>
-                        <Image src={Mobile} alt="Web-Dev-Img" className="w-100 rounded-t-lg object contain" />
-                    </span> 
+  return (
+    <div
+      id="expertise"
+      className="w-full flex flex-col items-center bg-[#0a0a0f] scroll-mt-20 text-white py-16 md:py-24">
+      <h2 className="text-center text-3xl font-bold mb-2 relative">
+        My Expertise
+        <span className="block w-20 h-1 bg-red-500 mx-auto mt-2 rounded-full"></span>
+      </h2>
 
-                    <h2 className="text-xl font-bold mt-7 mb-5">Web Development</h2>
-
-                    <p className="text-center p-3">
-                        Every website should be built with two primary goals. Firstly, it needs
-                        work across all devices. Secondly,
-                        it needs to be fast as possible.
-                    </p>
-
-                    <button className="bg-red-500 py-3 px-5 rounded-full font-bold mt-10 mb-5 hover:bg-transparent border-3 border-red-500 cursor-pointer">Read More</button>
-
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl w-full px-6 mt-12 md:mt-16">
+        {servicesList.map((service) => {
+          const IconComponent = service.icon;
+          return (
+            <div
+              key={service.id}
+              className="relative bg-[#11111d] border border-[#1f1e33] rounded-2xl p-8 flex flex-col min-h-[380px] transition-all duration-300 ease-in-out hover:border-red-500 hover:shadow-lg hover:shadow-red-500/5 cursor-default group">
+              {/* Header: Icon & Number */}
+              <div className="flex items-start justify-between">
+                <div className="w-12 h-12 flex items-center justify-center bg-[#1d1b38] border border-[#2b2756] rounded-xl transition-all duration-300">
+                  <IconComponent className="w-5 h-5 text-[#5e58e6] transition-all duration-300" />
                 </div>
+                <span className="text-[#3b3a4a] font-mono text-sm font-semibold tracking-wider transition-all duration-300 group-hover:text-red-500/50">
+                  {service.id}
+                </span>
+              </div>
 
-                <div className="flex flex-col max-w-[350px] bg-[#191919] rounded-md items-center">
-                    <span>
-                        <Image src={Mobile} alt="Web-Dev-Img" className="w-100 rounded-t-lg" />
-                    </span> 
+              {/* Title */}
+              <h3 className="text-white text-xl font-bold mt-8 mb-4 tracking-wide font-sans">
+                {service.title}
+              </h3>
 
-                    <h2 className="text-xl font-bold mt-7 mb-5">Mobile App Development</h2>
+              {/* Description */}
+              <p className="text-[#94a3b8] text-sm leading-relaxed text-left mb-8 grow">
+                {service.description}
+              </p>
 
-                    <p className="text-center p-3">
-                        Every website should be built with two primary goals. Firstly, it needs
-                        work across all devices. Secondly,
-                        it needs to be fast as possible.
-                    </p>
-
-                    <button className="bg-red-500 py-3 px-5 rounded-full font-bold mt-10 mb-5 hover:bg-transparent border-3 border-red-500 cursor-pointer">Read More</button>
-                </div>
-
-               <div className="flex flex-col max-w-[350px] bg-[#191919] rounded-md items-center">
-                    <span>
-                        <Image src={Mobile} alt="Web-Dev-Img" className="w-100 rounded-t-lg" />
-                    </span> 
-
-                    <h2 className="text-xl font-bold mt-7 mb-5">Desktop App Development</h2>
-
-                    <p className="text-center p-3">
-                        Every website should be built with two primary goals. Firstly, it needs
-                        work across all devices. Secondly,
-                        it needs to be fast as possible.
-                    </p>
-
-                    <button className="bg-red-500 py-3 px-5 rounded-full font-bold mt-10 mb-5 hover:bg-transparent border-3 border-red-500 cursor-pointer">Read More</button>
-               </div>
-
+              {/* Tags */}
+              <div className="flex flex-wrap gap-2 mt-auto">
+                {service.tags.map((tag, tagIndex) => (
+                  <span
+                    key={tagIndex}
+                    className="bg-[#181829] text-[#8180ab] text-[13px] font-mono px-3.5 py-1.5 rounded-full border border-[#222238] transition-all duration-30">
+                    {tag}
+                  </span>
+                ))}
+              </div>
             </div>
-        </div>
-    )
+          );
+        })}
+      </div>
+    </div>
+  );
 }
