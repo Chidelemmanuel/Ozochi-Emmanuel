@@ -131,6 +131,7 @@ export default function RootLayout({
     knowsAbout: [
       "HTML",
       "CSS",
+      "TailwindCSS",
       "JavaScript",
       "TypeScript",
       "React-Native",
@@ -141,9 +142,17 @@ export default function RootLayout({
     ],
     sameAs: [
       // Replace with your real profile URLs
-      "https://github.com/Chidelemmanuel/",
+      "https://github.com/Chidelemmanuel",
       "https://www.linkedin.com/in/emmanuel-ozochi-45b835247/",
+      "https://x.com/Ozoronebillion",
     ],
+
+    verification: {
+      // google: "YOUR_GOOGLE_VERIFICATION_TOKEN",
+      other: {
+        // "msvalidate.01": "3EA1654BBADD2CAAF12EF396318BD94D", // from Bing webMaster
+      },
+    },
   };
 
   return (
