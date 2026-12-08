@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Ascent from "@/public/ai.png";
 import Osmaxin from "@/public/osmaxin.png";
+import Nkwado from "@/public/nkwado.png";
 import Attendance from "@/public/attendance.png";
 import Hotel from "@/public/hotel.png";
 import Ventlio from "@/public/ventlio.png"
@@ -29,9 +30,67 @@ export default function Project () {
           <div className="bg-[#11111d] border border-[#1f1e33] rounded-xl hover:scale-105 ease-in duration-300 flex flex-col h-full">
             <span>
               <Image
+                src={Nkwado}
+                alt="Nkwado web view"
+                className="rounded-t-lg object contain"
+              />
+            </span>
+            <h2 className="text-xl mt-5 px-2 font-semibold text-red-500 lg:text-4xl">
+              {" "}
+              Nkwado{" "}
+            </h2>
+            <p className="mt-5 px-2">
+              Nkwado is an all-in-one e-commerce and delivery platform, built to
+              connect buyers, sellers, and logistics partners with a focus on
+              trust and fast local fulfillment.
+            </p>
+            <section className="flex flex-col my-10 px-2 space-y-2">
+              <div className="space-x-3">
+                <span className="bg-[#7a4747] px-3 py-2 rounded-md">
+                  React Native
+                </span>
+                <span className="bg-[#7a4747] px-3 py-2 rounded-md">
+                  Fetch API
+                </span>
+              </div>
+              <div className="mt-5 space-x-3">
+                <span className="bg-[#7a4747] px-3 py-2 rounded-md">
+                  Typescript
+                </span>
+                <span className="bg-[#7a4747] px-3 py-2 rounded-md">
+                  Tailwindcss
+                </span>
+                <span className="bg-[#7a4747] px-3 py-2 rounded-md">
+                  Zustand
+                </span>
+              </div>
+            </section>
+            <div className="mt-auto">
+              <hr className="mx-auto" />
+              <section className="flex justify-between p-5">
+                <Link href="https://nkwado.com/" target="_blank">
+                  <span className="flex gap-2">
+                    <Eye color="red" />
+                    <h4 className="font-bold">Live</h4>
+                  </span>
+                </Link>
+
+                <Link href="#" target="_blank">
+                  <span className="flex gap-2">
+                    <Github color="red" />
+                    <h4 className="font-bold">Code</h4>
+                  </span>
+                </Link>
+              </section>
+            </div>
+          </div>
+
+          <div className="bg-[#11111d] border border-[#1f1e33] rounded-xl hover:scale-105 ease-in duration-300 flex flex-col h-full">
+            <span>
+              <Image
                 src={Ascent}
                 alt="Project Ascent web view"
-                className="rounded-t-lg object contain h-[35vh]"
+                className="rounded-t-lg object contain"
               />
             </span>
             <h2 className="text-xl mt-5 px-2 font-semibold text-red-500 lg:text-4xl">
@@ -91,7 +150,7 @@ export default function Project () {
               <Image
                 src={Xpresshare}
                 alt="Xpresshare web view"
-                className="rounded-t-lg object contain h-[35vh]"
+                className="rounded-t-lg object contain"
               />
             </span>
             <h2 className="text-xl mt-5 px-2 font-semibold text-red-500 lg:text-4xl">
@@ -151,7 +210,7 @@ export default function Project () {
               <Image
                 src={Osmaxin}
                 alt="Project Ascent web view"
-                className="rounded-t-lg object contain h-[35vh]"
+                className="rounded-t-lg object contain"
               />
             </span>
             <h2 className="text-xl mt-5 px-2 font-semibold text-red-500 lg:text-4xl">
@@ -266,7 +325,7 @@ export default function Project () {
               <Image
                 src={Rushbill}
                 alt="Project Ascent web view"
-                className="rounded-t-lg object contain h-[35vh]"
+                className="rounded-t-lg object contain"
               />
             </span>
             <h2 className="text-xl mt-5 px-2 font-semibold text-red-500 lg:text-4xl">
@@ -332,7 +391,7 @@ export default function Project () {
               <Image
                 src={Ventlio}
                 alt="Ventlio"
-                className="rounded-t-lg object contain h-[35vh]"
+                className="rounded-t-lg object contain"
               />
             </span>
             <h2 className="text-xl mt-5 px-2 font-semibold text-red-500 lg:text-4xl">
